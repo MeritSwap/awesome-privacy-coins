@@ -74,7 +74,7 @@
 - **[TradeOgre](https://tradeogre.com/)** - A niche exchange specializing in privacy-focused and lesser-known cryptocurrencies.
 - **[BitcoinVN](https://bitcoinvn.io/)** - A non-custodial instant exchange supporting Monero (XMR) with fiat on/off ramp, operating since 2014.
 - **[AtomicDEX](https://atomicdex.io/)** - A decentralized exchange supporting privacy coins like Monero and Zcash.
-- **[MeritSwap](https://meritswap.com/)** - A non-custodial cross-chain swap interface that compares quotes across routes, with swaps to shielded Zcash (ZEC) addresses through NEAR Intents and to and from Monero (XMR) through Houdini.
+- **[MeritSwap](https://meritswap.com/)** - A non-custodial cross-chain swap aggregator supporting shielded Zcash (ZEC) payouts and Monero (XMR) swaps, with no account required.
 
 ## Educational Resources
 
